@@ -7,7 +7,7 @@ if (!isset($_SESSION['user_id'])) {
     exit;
 }
 
-$batas_waktu = 1800;   
+$batas_waktu = 600;   
 if (time() - $_SESSION['aktif_terakhir'] > $batas_waktu) {
     session_unset();
     session_destroy();
